@@ -59,6 +59,7 @@ export function Footer() {
               href="/"
               aria-label={`${siteConfig.name} home`}
               className="block"
+              prefetch={false}
             >
               <span className="block font-impact text-[clamp(4rem,14vw,12rem)] uppercase leading-[0.85] tracking-tight text-cream">
                 Meet
@@ -89,7 +90,7 @@ export function Footer() {
               </h3>
               <ul className="mt-5 space-y-3 text-sm">
                 <li>
-                  <Link href="/" className="text-cream/85 transition-colors hover:text-brand-orange-300">
+                  <Link href="/" prefetch={false} className="text-cream/85 transition-colors hover:text-brand-orange-300">
                     Home
                   </Link>
                 </li>
@@ -97,6 +98,7 @@ export function Footer() {
                   <li key={link.href}>
                     <Link
                       href={link.href}
+                      prefetch={false}
                       className="text-cream/85 transition-colors hover:text-brand-orange-300"
                     >
                       {link.label}

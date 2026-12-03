@@ -91,6 +91,7 @@ export function Header() {
             </a>
             <Link
               href="/reservations"
+              prefetch={false}
               className={`hidden h-10 items-center justify-center rounded-full px-5 text-sm font-medium transition-colors md:inline-flex ${ctaClasses}`}
             >
               Book a Table
@@ -157,6 +158,7 @@ export function Header() {
                 <li key={link.href}>
                   <Link
                     href={link.href}
+                    prefetch={false}
                     onClick={() => setOpen(false)}
                     className="block border-b border-cream-strong py-4 font-display font-semibold text-brand-navy-800 transition-colors hover:text-brand-orange-500"
                   >
@@ -168,6 +170,7 @@ export function Header() {
             <div className="mt-auto space-y-3 p-6">
               <Link
                 href="/reservations"
+                prefetch={false}
                 onClick={() => setOpen(false)}
                 className="flex h-12 items-center justify-center rounded-full bg-brand-navy-800 text-sm font-medium text-cream transition-colors hover:bg-brand-navy-700"
               >
